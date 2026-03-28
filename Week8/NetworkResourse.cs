@@ -2,7 +2,7 @@ namespace Week8;
 
 public class NetworkResource : Resourse, IDisposable
 {
-    public NetworkResourse(string name) : base(name)
+    public NetworkResource(string name) : base(name)
     {
     }
     public override void Open()
