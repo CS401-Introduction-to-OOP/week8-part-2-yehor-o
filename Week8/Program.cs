@@ -1,9 +1,4 @@
 ﻿
-class Program
-{
-    public static void Main()
-    {
-        
-    }
-    
-}
+using Week8;
+
+BoxingTester.Test();
