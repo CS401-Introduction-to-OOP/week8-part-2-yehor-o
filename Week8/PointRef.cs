@@ -7,6 +7,6 @@ public class PointRef
     
     public void Print()
     {
-        Console.WriteLine($"The coordinates is ({X};{Y}");
+        Console.WriteLine($"The coordinates is ({X};{Y})");
     }
 }
