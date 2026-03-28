@@ -8,10 +8,12 @@ public class NetworkResource : Resourse, IDisposable
     public override void Open()
     {
         IsOpen = true;
+        Console.WriteLine($"Network resourse {Name} is opened");
     }
     public override void Close()
     {
         IsOpen = false;
+        Console.WriteLine($"Network resourse {Name} is closed");
     }
     public void Dispose()
     {

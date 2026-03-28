@@ -9,10 +9,12 @@ public class FileResource : Resourse, IDisposable
     public override void Open()
     {
         IsOpen = true;
+        Console.WriteLine($"File resourse {Name} is opened");
     }
     public override void Close()
     {
         IsOpen = false;
+        Console.WriteLine($"File resourse {Name} is closed");
     }
     public void Dispose()
     {

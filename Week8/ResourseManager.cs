@@ -10,6 +10,7 @@ public class ResourseManager<T> where T : Resourse
         {
             resourse.Open();
         }
+        Console.WriteLine("All resourses is opened");
     }
     public void CloseAll()
     {
@@ -17,5 +18,6 @@ public class ResourseManager<T> where T : Resourse
         {
             resourse.Close();
         }
+        Console.WriteLine("All resourses is closed");
     }
 }
